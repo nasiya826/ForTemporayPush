@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="parameter(failed)">
+    <parameter name="password" value="admin"/>
+    <parameter name="new_News" value="K wave in India"/>
+    <parameter name="new_Password" value="1995"/>
+    <parameter name="new_category" value="games"/>
+    <parameter name="new_UserName" value="Taehyung"/>
+    <parameter name="category_img" value="C:\Users\HP\Downloads\download (5)_imresizer.jpg"/>
+    <parameter name="username" value="admin"/>
+    <classes>
+      <class name="testscript.ManageCategoryTest">
+        <methods>
+          <include name="afterMethode"/>
+          <include name="newCategoryMethode" invocation-numbers="0"/>
+          <include name="beforMethod"/>
+        </methods>
+      </class> <!-- testscript.ManageCategoryTest -->
+      <class name="testscript.HomePageTest">
+        <methods>
+          <include name="afterMethode"/>
+          <include name="logOut" invocation-numbers="0"/>
+          <include name="beforMethod"/>
+        </methods>
+      </class> <!-- testscript.HomePageTest -->
+      <class name="testscript.AdminPageTest">
+        <methods>
+          <include name="newUser" invocation-numbers="0"/>
+          <include name="afterMethode"/>
+          <include name="beforMethod"/>
+        </methods>
+      </class> <!-- testscript.AdminPageTest -->
+    </classes>
+  </test> <!-- parameter(failed) -->
+</suite> <!-- Failed suite [Suite] -->
